@@ -4,9 +4,6 @@ body{
 h1 {
     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     text-align: center;
-    text-size: 500px;
-    colour: rgb(142, 29, 131)
-}
-h1{
-    color: rgb(112, 62, 229);
+    font-size: 500px;
+    color: rgb(142, 29, 131)
 }
