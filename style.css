@@ -1,11 +1,11 @@
 body{
-    background-color: purple;
+    background-color: rgb(250, 109, 250);
 }
 h1 {
     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     text-align: center;
     text-size: 100px;
-    colour: rgb(112, 62, 229)
+    colour: rgb(142, 29, 131)
 }
 h1{
     color: rgb(112, 62, 229);
