@@ -24,5 +24,10 @@ h2{
 .subhead {
     font-size: 40px;
     color:rgb(142, 29, 131)
-    font-family:impact, Haettenschweiler, 'Arial Narrow bold', sans-serif;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow bold', sans-serif;
+}
+
+.compositions-page p {
+    font-size: 30px;
+
 }
